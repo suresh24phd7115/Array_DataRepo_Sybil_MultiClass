@@ -66,11 +66,20 @@ Runtime on a Colab CPU is about 2–3 hours for Parts 1–8. The AdaBoost baseli
 
 ## Data
 
-The data are a subset of the **VeReMi Extension** dataset by Kamel et al., which is publicly available on Zenodo. Please cite the original dataset if you use it:
+The data used in this work are a subset of the **VeReMi Extension** dataset (Kamel et al., 2020),
+licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+**Download:** https://doi.org/10.5281/zenodo.24744834
+(unzip `All_Class0and16,17,18,19.zip` next to the notebook before running it)
+
+**Changes made:** we kept only the genuine class (0) and the four Sybil classes (16, 17, 18, 19)
+and combined them into a single CSV file (748,438 messages).
+
+Original dataset: https://doi.org/10.5281/zenodo.20090854
+
+Please cite the original dataset if you use it:
 
 > J. Kamel, M. Wolf, R.W. van der Heijden, A. Kaiser, P. Urien, F. Kargl, "VeReMi Extension: A dataset for comparable evaluation of misbehavior detection in VANETs," in *Proc. IEEE ICC 2020*, pp. 1–6. https://doi.org/10.1109/ICC40277.2020.9148873
-
-Dataset website: https://veremi-dataset.github.io/veremi-extension
 
 ## Citation
 
