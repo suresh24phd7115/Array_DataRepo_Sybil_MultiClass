@@ -48,8 +48,8 @@ The proposed model achieves the highest macro-F1 in all five splits. SHAP analys
 | File | Description |
 |---|---|
 | `Sybil_Detection_Final_Pipeline.ipynb` | Complete pipeline: feature engineering, leakage analysis, configuration selection, baselines, ablation, SHAP and robustness |
-| `All_Class0and16,17,18,19.csv` | Subset of VeReMi Extension with genuine messages and the four Sybil classes (748,438 messages) |
-| `results/` | CSV results and figures produced by the notebook |
+| `All_Class0and16,17,18,19.zip` | The dataset (`All_Class0and16,17,18,19.zip`) is hosted on Zenodo; see the [Data](#data) section for the download link.|
+| `results/` | CSV results and figures (PNG, 300 dpi) produced by the notebook |
 
 ## How to run
 
